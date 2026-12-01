@@ -1,0 +1,28 @@
+{
+  "files": [
+    "dist",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "paths": [
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "dist/chunk-U46HUKN7.cjs",
+    "dist/chunk-U46HUKN7.cjs.map",
+    "dist/chunk-Y3ZAYYNZ.js",
+    "dist/chunk-Y3ZAYYNZ.js.map",
+    "dist/extract.cjs",
+    "dist/extract.cjs.map",
+    "dist/extract.d.cts",
+    "dist/extract.d.ts",
+    "dist/extract.js",
+    "dist/extract.js.map",
+    "dist/index.cjs",
+    "dist/index.cjs.map",
+    "dist/index.d.cts",
+    "dist/index.d.ts",
+    "dist/index.js",
+    "dist/index.js.map",
+    "package.json"
+  ]
+}

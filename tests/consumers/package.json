@@ -1,0 +1,17 @@
+{
+  "name": "archive-real-consumer-qualification",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "tar": "file:./package-under-test.tgz",
+    "@typespec/compiler": "1.16.0",
+    "node-gyp": "11.5.0",
+    "cacache": "19.0.1"
+  },
+  "overrides": {
+    "tar": "$tar",
+    "glob": "npm:@plasius/glob@1.1.1",
+    "minimatch": "11.0.9"
+  }
+}

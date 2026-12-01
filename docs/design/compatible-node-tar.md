@@ -10,7 +10,7 @@ Parent: site Epic #1596, Feature #1597, Story #2571. Inherit platform.public-art
 
 Existing @plasius/storage provides Azure and immutable asset/JSON storage, not a tar compatibility surface. No existing Plasius archive package was found. Reuse Schema's template, tests, legal/privacy and tokenless CD contract. Use the patched upstream tar 8 engine behind a distinct dependency alias to avoid override recursion. Do not rename or copy the vulnerable v7 implementation to evade scanning, recreate tar parsing, or weaken extraction path/link/resource protections.
 
-The initial supported contract is derived from the installed consumer call graph, not an unqualified promise of every tar 7 API. Provide dual ESM/CJS root and extract subpath entries, extract/x stream and file APIs, callbacks where used, filter/strip/cwd/warning propagation, and documented create/list helpers needed for real consumer fixtures. Explicitly reject unsupported options and APIs instead of silently changing their semantics. Preserve TypeSpec's end-after-extraction guarantee and node-gyp's pipeline completion/error semantics.
+The initial supported contract is derived from the installed consumer call graph, not an unqualified promise of every tar 7 API. Provide dual ESM/CJS root and extract subpath entries, extract/x stream and file APIs, callbacks where used, and filter/strip/cwd/warning propagation. Test fixture archives use the patched engine directly; legacy public create/list/parser APIs are outside this initial extraction contract. Explicitly reject unsupported options and APIs instead of silently changing their semantics. Preserve TypeSpec's end-after-extraction guarantee and node-gyp's pipeline completion/error semantics.
 
 ## Stream and safety requirements
 
