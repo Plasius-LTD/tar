@@ -1,6 +1,6 @@
 {
   "name": "@plasius/tar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Bounded Node archive extraction compatibility over the patched tar engine",
   "type": "module",
   "sideEffects": false,
