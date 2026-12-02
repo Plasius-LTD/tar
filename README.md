@@ -2,7 +2,7 @@
 
 Node archive extraction compatibility over the patched upstream tar engine.
 
-This package is in preparation under [Task #1](https://github.com/Plasius-LTD/tar/issues/1). It has not been registered or released. Do not adopt an unpublished candidate in production.
+This package is qualified under [Task #1](https://github.com/Plasius-LTD/tar/issues/1). Adopt only a verified public release. The one-time staged 0.1.0 registration and npm-managed 0.0.0-stage marker are not usable releases; 0.1.0 remains reserved permanently. See the [registration and release record](docs/design/tokenless-registration.md).
 
 The intended contract preserves the Node stream, file, filter, strip and completion interfaces used by TypeSpec and node-gyp. It is not a blanket implementation of every tar 7 API. The [design](docs/design/compatible-node-tar.md) and [decision](docs/adrs/0001-patched-engine-compatibility.md) define the supported boundary and qualification requirements.
 

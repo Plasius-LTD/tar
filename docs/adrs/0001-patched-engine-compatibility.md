@@ -18,6 +18,6 @@ The test contract includes the original failing entry, alternate malformed input
 
 Parent Epic #1596, Feature #1597 and Story #2571 live in the site repository; implementation Task #1 lives here. Rollout inherits `platform.public-artifact-integrity.enabled`; archive and release safety are unconditional. The package has no entitlement control or remote flag client.
 
-Use Schema's tokenless pipeline. Public publication is only through main/cd.yml/production OIDC. No npm secrets may be created or consumed. Initial registration is a separate approval boundary, and no other package's exception applies. The site must wait for a verified public package before adopting the replacement.
+Use Schema's tokenless pipeline. Public publication is only through main/cd.yml/production OIDC. No npm secrets may be created or consumed. Initial registration is a separate approval boundary, and no other package's exception applies. The owner approved Tar's exact-artifact staged registration on 2 December 2026; [ADR 0002](0002-tokenless-registration.md) records that narrow exception. The site must wait for a verified public package before adopting the replacement.
 
 The compatibility surface is intentionally documented and tested, rather than claiming all tar 7 internals. Upstream security fixes require review and fresh consumer qualification. Extraction is not transactional: entries already safely written may remain when later input fails, as in the consuming libraries' existing contract.

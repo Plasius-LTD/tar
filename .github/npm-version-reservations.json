@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "packageName": "@plasius/tar",
+  "repository": "Plasius-LTD/tar",
+  "reservations": [
+    {
+      "version": "0.1.0",
+      "reason": "npm-staged-registration",
+      "stageId": "59b176a9-3e97-4c44-8abb-8b90b8f29ba7",
+      "sourceCommit": "10ef52f7ce216d9a149b4e2f1c52cc8ac88b21a7",
+      "workflowRunId": 46845260755,
+      "workflowRunAttempt": 1,
+      "artifactId": 15585799467,
+      "sha256": "29df6da17fded51b78ba68ee39d9de79b6b0b260393e6f5e3018b8cbe334bc8e"
+    }
+  ]
+}
