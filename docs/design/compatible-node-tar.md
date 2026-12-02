@@ -27,7 +27,7 @@ Bridge Node writable input to the engine's web stream with bounded backpressure.
 
 ## Delivery and registration
 
-Prepare reviewed source and immutable workflow-built archives through main cd.yml / production. Never create or consume NPM_TOKEN, NPM_BOOTSTRAP_TOKEN, aliases or stored publishing credentials. New-package registration is a separate provider constraint: the existing exception covers Arcade only. Do not stage, register, publish locally or assume that exception extends here. If registration is required, make the exact verified artifact and proposed tokenless route reviewable before requesting the necessary narrow authorization. Public publication must remain OIDC through approved CD. The site can adopt only a verified published version, after all consuming and security gates pass.
+Prepare reviewed source and immutable workflow-built archives through main cd.yml / production. Never create or consume NPM_TOKEN, NPM_BOOTSTRAP_TOKEN, aliases or stored publishing credentials. New-package registration is a separate provider constraint. On 2 December 2026, the owner approved the narrow Tar-specific staged-registration procedure in Task #1. The [exact-artifact record](tokenless-registration.md) documents its source, run, archive, reservation and cleanup gates; it grants no general local publication or registration permission. Public publication must remain OIDC through approved CD. The site can adopt only a verified published version, after all consuming and security gates pass.
 
 ## Rollback
 

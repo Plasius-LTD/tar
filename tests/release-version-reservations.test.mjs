@@ -157,3 +157,29 @@ test("uses npm's canonical version identity for build metadata and duplicate res
   }
   assert.equal(runReservationCommand(["assert-publishable", identity.packageName, "0.1.0-beta.0+build.1", identity.repository], { file }), 0);
 }));
+
+
+test("the reviewed Tar registration permanently reserves only its exact version identity", () => {
+  const file = fileURLToPath(new URL("../.github/npm-version-reservations.json", import.meta.url));
+  const actual = JSON.parse(readFileSync(file, "utf8"));
+  const manifest = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
+  const repository = new URL(manifest.repository.url.replace(/^git\+/u, "")).pathname.slice(1).replace(/\.git$/u, "");
+  assert.equal(actual.packageName, manifest.name);
+  assert.equal(actual.repository, repository);
+  assert.equal(actual.reservations.length, 1);
+  assert.deepEqual(actual.reservations[0], {
+    version: "0.1.0", reason: "npm-staged-registration",
+    stageId: "59b176a9-3e97-4c44-8abb-8b90b8f29ba7",
+    sourceCommit: "10ef52f7ce216d9a149b4e2f1c52cc8ac88b21a7",
+    workflowRunId: 46845260755, workflowRunAttempt: 1, artifactId: 15585799467,
+    sha256: "29df6da17fded51b78ba68ee39d9de79b6b0b260393e6f5e3018b8cbe334bc8e",
+  });
+  for (const version of ["0.1.0", "0.1.0+registration"]) {
+    const result = spawnSync(process.execPath, [script, "assert-publishable", actual.packageName, version, actual.repository], { encoding: "utf8", timeout: 5000 });
+    assert.equal(result.status, 1);
+    assert.equal(result.stdout, "");
+    assert.equal(result.stderr, "npm version reservation check failed.\n");
+  }
+  const next = spawnSync(process.execPath, [script, "assert-publishable", actual.packageName, "0.1.1", actual.repository], { encoding: "utf8", timeout: 5000 });
+  assert.equal(next.status, 0, next.stderr);
+});
