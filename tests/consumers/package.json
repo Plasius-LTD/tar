@@ -11,7 +11,7 @@
   },
   "overrides": {
     "tar": "$tar",
-    "glob": "npm:@plasius/glob@1.1.1",
-    "minimatch": "11.0.9"
+    "glob": "npm:@plasius/glob@1.1.4",
+    "minimatch": "11.0.10"
   }
 }
