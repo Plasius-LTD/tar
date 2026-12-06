@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## [0.1.2] - 2026-12-06
+
 - Refresh npm dependencies and the sealed consumer fixture; use patched minimatch 11.0.10 and the newly verified Plasius glob release.
 
 ## [0.1.1] - 2026-12-02
@@ -13,5 +15,6 @@
 - Define the compatible Node extraction boundary, patched-engine reuse and qualification plan for the initial package.
 - Add bounded Node stream/file/synchronous extraction over tar 8.0.4, with completion, cancellation, filter and path-safety regression tests and inherited tokenless release checks.
 
-[Unreleased]: https://github.com/Plasius-LTD/tar/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/tar/compare/v0.1.2...HEAD
 [0.1.1]: https://github.com/Plasius-LTD/tar/releases/tag/v0.1.1
+[0.1.2]: https://github.com/Plasius-LTD/tar/releases/tag/v0.1.2
