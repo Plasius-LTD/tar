@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Refresh npm dependencies and the sealed consumer fixture; use patched minimatch 11.0.10 and the newly verified Plasius glob release.
+
 ## [0.1.1] - 2026-12-02
 
 ### Added
