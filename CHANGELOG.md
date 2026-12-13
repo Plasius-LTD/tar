@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-13).
+
 ## [0.1.2] - 2026-12-06
 
 - Refresh npm dependencies and the sealed consumer fixture; use patched minimatch 11.0.10 and the newly verified Plasius glob release.
